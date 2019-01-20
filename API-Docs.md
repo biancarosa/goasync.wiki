@@ -10,6 +10,8 @@ Returns the status of a task.
 
 # Async - POST [/async]
 
+Creates an async task.
+
 ## Request body
 ```{
     "method": "GET",
