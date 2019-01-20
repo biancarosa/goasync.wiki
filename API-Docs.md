@@ -13,7 +13,8 @@ Returns the status of a task.
 Creates an async task.
 
 ## Request body
-```{
+```
+{
     "method": "GET",
     "url": "http://www.google.com",
     "name": "identify your task"
